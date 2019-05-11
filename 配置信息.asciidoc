@@ -1,0 +1,15 @@
+# 配置信息
+QuickDAO作为QuickDAO项目的入口类,可根据您的个性化需要配置参数.
+
+## 配置参数接口
+
+|API|说明|
+|---|---|
+|QuickDAO dataSource(DataSource dataSource)|指定DataSource,一个DAO实例只能对应一个DataSource|
+|QuickDAO packageName(String packageName)|要扫描的实体类包名,默认前缀为空.|
+|QuickDAO packageName(String packageName,String prefix)|要扫描的实体类包名,同时指定它在数据库的别名前缀.可多次调用该方法扫描多个包,但需要指定不同的前缀|
+|QuickDAO ignorePackageName(String ignorePackageName)|扫描实体类时需要忽略的包名或者类名|
+|QuickDAO ignoreClass(Class _class)|实体类要忽略的Class对象|
+|QuickDAO filter(Predicate<Class> predicate)|自定义过滤规则|
+|QuickDAO foreignKey(boolean openForeignKey)|是否开启外键约束,默认不开启|
+|QuickDAO autoCreateTable(boolean autoCreateTable)|是否启动时自动新建表,默认开启|
